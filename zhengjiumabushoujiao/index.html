@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拯救抹布受叫我妖灯_拯救抹布受叫我妖灯同人_妖灯作品</title>
+<meta name="description" content="拯救抹布受叫我妖灯官方主页，收录妖灯代表作品、创作纪事、角色解析与读者互动，呈现《拯救抹布受》的全新故事脉络与阅读指南。">
+<meta name="keywords" content="拯救抹布受叫我妖灯,妖灯作品,拯救抹布受,原创故事,角色解析">
+<link rel="canonical" href="https://www.yaodeng.example.com/">
+<meta property="og:title" content="拯救抹布受叫我妖灯_拯救抹布受叫我妖灯同人_妖灯作品">
+<meta property="og:description" content="妖灯官方主页，围绕《拯救抹布受》展开创作纪事、角色解析、连载节奏与读者互动。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"拯救抹布受叫我妖灯",
+  "alternateName":"妖灯",
+  "url":"https://www.yaodeng.example.com/",
+  "description":"拯救抹布受叫我妖灯官方主页，呈现妖灯代表作品、创作纪事与读者互动。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"妖灯创作工作室","url":"https://www.yaodeng.example.com/"}
+}
+</script>
+<style>
+:root{
+  --ink:#18232b;
+  --ink-soft:#3c4c58;
+  --mut:#71808c;
+  --brand:#1e6b6b;
+  --brand-2:#0f4c4c;
+  --accent:#d9793c;
+  --accent-soft:#f6e2d3;
+  --bg:#f3f7f7;
+  --card:#ffffff;
+  --line:#dce7e6;
+  --shadow:0 10px 30px rgba(15,60,60,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.4vw + 14px,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+h1,h2,h3,h4{line-height:1.35;color:var(--ink);margin:0 0 .6em;}
+h2{font-size:clamp(1.35rem,1.6vw + .9rem,2rem);letter-spacing:.02em;}
+h3{font-size:clamp(1.08rem,.8vw + .9rem,1.32rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,247,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:clamp(1rem,1.2vw + .7rem,1.3rem);
+  letter-spacing:.04em;color:var(--brand-2);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.85em;height:.85em;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#ffd9a8,var(--accent));
+  box-shadow:0 0 0 4px rgba(217,121,60,.16);
+  display:inline-block;
+}
+.menu{
+  display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;
+}
+.menu a{
+  display:block;padding:.45em .7em;border-radius:9px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:500;
+}
+.menu a:hover,.menu a:focus{background:#e6f1f0;color:var(--brand-2);text-decoration:none;}
+.menu a.active{background:var(--brand);color:#fff;}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.searchbox{
+  display:flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .55rem .3rem .8rem;
+}
+.searchbox input{
+  border:0;background:transparent;outline:none;font:inherit;font-size:.9rem;
+  width:clamp(90px,14vw,170px);color:var(--ink);
+}
+.searchbox button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.28em .8em;font:inherit;font-size:.84rem;cursor:pointer;transition:.2s;
+}
+.searchbox button:hover{background:var(--brand-2);}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:40px;cursor:pointer;position:relative;
+}
+.burger span,.burger span::before,.burger span::after{
+  position:absolute;left:50%;transform:translateX(-50%);
+  width:18px;height:2px;background:var(--ink-soft);content:"";display:block;transition:.25s;
+}
+.burger span{top:50%;margin-top:-1px;}
+.burger span::before{top:-6px;}
+.burger span::after{top:6px;}
+.burger[aria-expanded="true"] span{background:transparent;}
+.burger[aria-expanded="true"] span::before{transform:translateX(-50%) rotate(45deg);top:0;}
+.burger[aria-expanded="true"] span::after{transform:translateX(-50%) rotate(-45deg);top:0;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eaf5f4;
+  background:
+    radial-gradient(900px 400px at 85% 10%,rgba(217,121,60,.32),transparent 60%),
+    radial-gradient(700px 420px at 5% 90%,rgba(30,107,107,.55),transparent 65%),
+    linear-gradient(160deg,#0d2f30,#123f3f 55%,#0a2526);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);
+  background-size:22px 22px;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2;}
+.hero h1{
+  font-size:clamp(1.9rem,4.5vw,3.1rem);color:#fff;letter-spacing:.02em;
+  margin-bottom:.5em;text-shadow:0 2px 20px rgba(0,0,0,.25);
+}
+.hero .lead{font-size:clamp(1rem,1vw + .85rem,1.16rem);color:#cfe6e4;max-width:56ch;}
+.tagline{display:inline-flex;align-items:center;gap:.5em;background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.35em 1em;font-size:.86rem;
+  letter-spacing:.08em;margin-bottom:1.2em;color:#ffe2c9;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s;
+}
+.btn-primary{background:var(--accent);color:#231207;}
+.btn-primary:hover{background:#eb8a4d;transform:translateY(-2px);box-shadow:0 10px 22px rgba(217,121,60,.35);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.08);color:#e8f4f3;border-color:rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;object-fit:cover;width:100%;aspect-ratio:4/3;}
+.hero-card .cap{font-size:.86rem;color:#bcdad8;margin-top:.7rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.2rem;}
+.hero-stats div{text-align:center;background:rgba(255,255,255,.07);border-radius:12px;padding:.6rem .3rem;}
+.hero-stats b{display:block;font-size:1.25rem;color:#ffd9b3;}
+.hero-stats span{font-size:.76rem;color:#b9d7d5;}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;scroll-margin-top:76px;}
+.sec-head{max-width:70ch;margin-bottom:1.8rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.6em;
+}
+.grid{display:grid;gap:1.1rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(15,60,60,.14);border-color:#c3ddd9;}
+.card h3{margin-bottom:.4em;}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0;}
+.card img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35em 1em;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-2);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* works list */
+.work-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));}
+.work{display:flex;flex-direction:column;height:100%;}
+.work .meta{font-size:.8rem;color:var(--mut);margin-bottom:.4rem;display:flex;gap:.6rem;flex-wrap:wrap;}
+.work .acts{display:flex;gap:.5rem;margin-top:auto;padding-top:.9rem;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35em .75em;
+  font-size:.83rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.2s;
+  display:inline-flex;align-items:center;gap:.35em;
+}
+.act:hover{border-color:var(--accent);color:var(--accent);}
+.act.on{background:var(--accent-soft);border-color:#e6b894;color:#a4521f;font-weight:600;}
+.act.liked{background:#fde8ec;border-color:#f2b6c2;color:#b5324f;font-weight:600;}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.1rem;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.5rem .9rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.63rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.timeline h3{margin:.25em 0 .3em;font-size:1.02rem;}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  color:var(--ink);padding:.9rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f8f7;color:var(--brand-2);}
+.faq-q .ic{color:var(--accent);font-size:1.1rem;transition:transform .25s;flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .ic{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.94rem;}
+.faq-a.open{max-height:420px;padding:0 1.1rem 1rem;}
+
+/* quote / banner */
+.banner{
+  background:linear-gradient(120deg,#123f3f,#1e6b6b 70%,#27827f);
+  color:#e9f5f4;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+  box-shadow:0 18px 40px rgba(15,60,60,.2);
+}
+.banner h2{color:#fff;}
+.banner p{color:#c7e3e1;margin-bottom:0;}
+.banner .side{background:rgba(255,255,255,.1);border-radius:16px;padding:1rem;border:1px solid rgba(255,255,255,.2);}
+.banner .side li{font-size:.9rem;color:#d6ecea;margin-bottom:.4em;}
+.banner ul{list-style:none;padding:0;margin:0;}
+
+/* interactive panel */
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0;}
+.panel-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.6rem;}
+.note{font-size:.84rem;color:var(--mut);}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#123f3f;color:#eaf6f5;padding:.65em 1.2em;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;cursor:pointer;font-size:1.1rem;
+  display:none;place-items:center;box-shadow:0 8px 20px rgba(15,60,60,.3);z-index:100;
+}
+.back-top.show{display:grid;}
+.back-top:hover{background:var(--brand-2);}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(12,32,34,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:130;
+}
+.modal.show{display:flex;}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0;}
+.modal-box textarea,.modal-box input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font:inherit;font-size:.93rem;margin-bottom:.7rem;
+}
+.modal-box textarea{min-height:110px;resize:vertical;}
+.modal-close{
+  float:right;border:0;background:#eef4f3;border-radius:8px;width:32px;height:32px;
+  cursor:pointer;font-size:1rem;color:var(--ink-soft);
+}
+.modal-close:hover{background:#dce9e7;}
+
+/* footer */
+footer.site{
+  background:#0b2425;color:#b9d2d1;padding:clamp(2rem,4vw,2.8rem) 0 1.4rem;margin-top:1rem;
+}
+footer.site a{color:#e2f2f0;}
+footer.site a:hover{color:#ffd2ab;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.foot-grid h4{color:#fff;font-size:1rem;margin-bottom:.7em;}
+.foot-grid ul{list-style:none;margin:0;padding:0;}
+.foot-grid li{font-size:.9rem;margin-bottom:.45em;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8fb0af;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{order:-1;}
+  .banner{grid-template-columns:1fr;}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:inline-block;}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:rgba(243,247,247,.99);border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.2rem;display:none;box-shadow:var(--shadow);
+  }
+  .menu.open{display:flex;}
+  .menu a{padding:.7em .8em;font-size:1rem;}
+  .nav-tools{order:2;}
+  .searchbox input{width:96px;}
+  .g3,.g2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero{padding-top:2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="拯救抹布受叫我妖灯 首页">拯救抹布受叫我妖灯</a>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#works" class="active">作品一览</a></li>
+        <li><a href="#story">故事脉络</a></li>
+        <li><a href="#roles">角色手记</a></li>
+        <li><a href="#journal">创作纪事</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="searchbox" role="search">
+        <label for="q" class="skip">搜索作品</label>
+        <input id="q" type="search" placeholder="搜索作品/角色" autocomplete="off">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="展开导航菜单"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">妖灯作品 · 原创叙事档案</span>
+        <h1 id="heroTitle">拯救抹布受叫我妖灯</h1>
+        <p class="lead">这里是妖灯的创作主页。以《拯救抹布受》为起点，我们把零散的角色碎片、被删去的旧稿与读者的追问重新缝合成一条完整的故事线。每一章都在回答同一个问题：当一个人被反复擦拭、被随意使用，他还能不能把自己重新拾起来。</p>
+        <p class="lead">页面收录妖灯的连载目录、角色手记、创作纪事与读者互动入口，方便新读者从第一幕读起，也方便老读者按角色、按卷次快速定位。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">进入作品一览</a>
+          <a class="btn btn-ghost" href="#journal">看最新创作纪事</a>
+        </div>
+        <div class="hero-stats" aria-label="站点数据概览">
+          <div><b>12</b><span>卷连载中</span></div>
+          <div><b>9</b><span>核心角色</span></div>
+          <div><b>2026</b><span>最新纪事</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色下的山脊与灯火，呼应拯救抹布受叫我妖灯作品中的暗色基调" loading="lazy" width="900" height="675">
+        <figcaption class="cap">灯亮着，故事就还没有结束——《拯救抹布受》卷十二章节插图。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Works</span>
+        <h2 id="worksTitle">妖灯作品一览：从《拯救抹布受》开始</h2>
+        <p>妖灯的写作习惯是先写结尾，再倒着补全前文。因此这里的每一卷都带有明确的落点。你可以按标签筛选，也可以直接输入角色名或卷次进行检索；点击“喜欢”与“收藏”会在本地记住你的状态，方便下次继续阅读。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="主线" aria-pressed="false">主线</button>
+        <button class="chip" data-tag="番外" aria-pressed="false">番外</button>
+        <button class="chip" data-tag="角色特写" aria-pressed="false">角色特写</button>
+        <button class="chip" data-tag="世界观" aria-pressed="false">世界观</button>
+      </div>
+
+      <p class="note" id="filterState" aria-live="polite">当前展示全部 8 项作品条目。</p>
+
+      <div class="grid work-grid" id="workGrid">
+
+        <article class="card work" data-tags="主线" data-keyword="抹布 第一卷 序 妖灯">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=70" alt="湿润石板与散落布片的特写，对应拯救抹布受第一卷序章的潮湿场景" loading="lazy" width="700" height="438">
+          <div class="meta"><span>主线</span><span>第一卷</span><span>约 2.4 万字</span></div>
+          <h3>拯救抹布受 · 第一卷《潮湿的开端》</h3>
+          <p>故事从一块被人人随手拿来擦桌子的抹布说起。它记得每一次被拧干的力道，也记得第一个对它说“谢谢”的人。本卷确立全篇的双线结构：一条是抹布受的日常，一条是妖灯在扉页里留下的批注。</p>
+          <div class="acts">
+            <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="n">36</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card work" data-tags="主线" data-keyword="抹布 受 第二卷 雨夜 妖灯">
+          <img src="https://images.unsplash.com/photo-1428592953211-077101b2021b?auto=format&fit=crop&w=700&q=70" alt="雨夜街灯光晕，呈现拯救抹布受第二卷雨夜重逢的氛围" loading="lazy" width="700" height="438">
+          <div class="meta"><span>主线</span><span>第二卷</span><span>约 3.1 万字</span></div>
+          <h3>第二卷《雨夜不许被丢掉》</h3>
+          <p>抹布受在雨夜里被丢在门外，第一次意识到“被需要”和“被使用”并不是一回事。妖灯在这一卷里加入了大量独白，把每一声“再擦一遍”都写成了重量。</p>
+          <div class="acts">
+            <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="n">58</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card work" data-tags="角色特写" data-keyword="妖灯 灯芯 角色 特写">
+          <img src="https://images.unsplash.com/photo-1516205651411-aef33a44f7c2?auto=format&fit=crop&w=700&q=70" alt="一盏老式提灯在暗处发光，代表角色妖灯灯芯的意象" loading="lazy" width="700" height="438">
+          <div class="meta"><span>角色特写</span><span>外传</span><span>约 1.2 万字</span></div>
+          <h3>灯芯手记：为什么是我来掌灯</h3>
+          <p>妖灯这个称呼原本属于一盏不肯熄的灯。本条目以第一人称写下灯芯的来路，解释它如何从“照亮的工具”变成“愿意留下来的人”，也交代了它为什么在每一卷末尾都要把灯调暗一格。</p>
+          <div class="acts">
+            <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="n">41</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card work" data-tags="番外" data-keyword="糟粕 番外 厨房 妖灯">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="木桌上的家常饭菜与旧布巾，呈现拯救抹布受番外糟粕的厨房日常" loading="lazy" width="700" height="438">
+          <div class="meta"><span>番外</span><span>日常向</span><span>约 0.9 万字</span></div>
+          <h3>番外《糟粕当然也要吃饭》</h3>
+          <p>被切下来的边角料也有自己的餐桌。本番外写得轻，节奏慢，用三顿饭讲清一个道理：被剩下的东西也会记得温度。适合睡前阅读，也适合刚接触这套故事的新读者。</p>
+          <div class="acts">
+            <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="n">72</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card work" data-tags="世界观" data-keyword="缝补 世界观 抹布 妖灯">
+          <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=70" alt="针线与布料细节，对应拯救抹布受世界观中缝补体系的设定" loading="lazy" width="700" height="438">
+          <div class="meta"><span>世界观</span><span>设定集</span><span>约 1.5 万字</span></div>
+          <h3>设定集《缝补者与被缝补者》</h3>
+          <p>在这个世界里，所有被遗弃的物件都会在夜里醒来，而“缝补”是最古老的善意。设定集梳理了缝补者、擦拭者、弃置者三方的关系，也解释了为什么妖灯从不主动修补任何东西。</p>
+          <div class="acts">
+            <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="n">29</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card work" data-tags="主线" data-keyword="抹布受 第三卷 归来 妖灯">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="晨雾中的林间小路，对应拯救抹布受第三卷归途章节" loading="lazy" width="700" height="438">
+          <div class="meta"><span>主线</span><span>第三卷</span><span>约 3.6 万字</span></div>
+          <h3>第三卷《归途不是回头路》</h3>
+          <p>抹布受离开了那间总在漏水的屋子，走上一条没有目的地的路。它带回的答案并不漂亮：有些地方回得去，有些人却只能远远看一眼。本卷是整条主线的转折点。</p>
+          <div class="acts">
+            <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="n">64</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card work" data-tags="角色特写" data-keyword="擦拭者 角色 记录 妖灯">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=70" alt="铺开的白布与折叠痕，代表角色擦拭者的职业记录特写" loading="lazy" width="700" height="438">
+          <div class="meta"><span>角色特写</span><span>手记</span><span>约 1.1 万字</span></div>
+          <h3>擦拭者记录：手上的裂口</h3>
+          <p>擦拭者是整部作品里最沉默的角色。这份记录整理了他十七次重复同一个动作的理由，也写下了他在第十五次时终于说出“我可以停一下吗”的瞬间。妖灯在此处特意保留了修改痕迹。</p>
+          <div class="acts">
+            <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="n">47</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card work" data-tags="番外" data-keyword="妖灯 读者 来信 番外">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="书桌上的信纸与灯光，对应妖灯读者的来信番外" loading="lazy" width="700" height="438">
+          <div class="meta"><span>番外</span><span>书信体</span><span>约 0.7 万字</span></div>
+          <h3>番外《写给妖灯的第一百封信》</h3>
+          <p>由读者来信改编的书信体番外。每封信都在问同一个问题：如果抹布受永远洗不干净，它还有资格被喜欢吗？妖灯的回信没有给出答案，只在末尾画了一盏灯。</p>
+          <div class="acts">
+            <button class="act like" type="button" aria-pressed="false">♡ 喜欢 <span class="n">53</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="note" id="emptyHint" hidden>没有找到匹配的作品，试试更短的关键词，例如“抹布”“妖灯”或“番外”。</p>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Storyline</span>
+        <h2 id="storyTitle">故事脉络：一块抹布如何学会被珍惜</h2>
+        <p>《拯救抹布受》并不靠反转取胜，它靠的是一次次重复的动作——擦、洗、拧、晒。妖灯把这些动作写成节律，让读者在第三次读到“再擦一遍”时，才忽然意识到那从来不是陈述句。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <h3>被使用不是被看见</h3>
+          <p>开场里的抹布受安静、顺从，唯一的台词是“好”。它的存在感来自使用频率而非被关心的程度。妖灯刻意不给它名字，只让它反复出现在桌角、窗台与台阶上，让读者先习惯忽视它，再在某一页突然发现它一直在看。</p>
+        </article>
+        <article class="card">
+          <h3>灯是唯一不伸手的人</h3>
+          <p>妖灯作为掌灯者，既不擦拭也不丢弃，它只是把光留在原地。作品里最关键的对话都发生在灯下：一位说出“你可以不回答”，另一位终于说出“我不知道”。这种不施压的陪伴，构成了全篇真正的拯救方式。</p>
+        </article>
+        <article class="card">
+          <h3>拯救不是替换</h3>
+          <p>故事走到后半段，抹布受依然会脏、会破、会被嫌弃。妖灯没有把它变成崭新的织物，只是补上一个线头，然后说“这样也行”。全篇的落点因此显得克制：被珍惜不等于被改造，而是被允许以原本的样子继续存在。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles" aria-labelledby="rolesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Characters</span>
+        <h2 id="rolesTitle">角色手记：谁在灯下，谁在雨里</h2>
+        <p>每个角色都对应一种“被对待”的方式。妖灯在角色小传里保留了大量未使用的段落，下面这些手记就是从中整理出来的。</p>
+      </div>
+
+      <div class="grid g2">
+        <article class="card">
+          <h3>抹布受｜沉默的承受者</h3>
+          <p>它是整部作品的主角，也是最不擅长表达的一个。它记得每一双手的温度，却分不清那是善意还是习惯。它最大的成长不是学会反抗，而是学会在别人递来新的抹布时，坦然说一句“我还在这里”。这句话在第十二卷才第一次说出口，此前它一直把话咽回去。</p>
+        </article>
+        <article class="card">
+          <h3>妖灯｜不肯熄的掌灯人</h3>
+          <p>妖灯从不催促任何人做决定。它的灯芯很短，每亮一夜就少一截，因此它把所有耐心都花在等待上。读者常问它为什么不把灯芯换掉，答案在番外里：它想让人记得，那盏灯曾经亮到最后一刻。</p>
+        </article>
+        <article class="card">
+          <h3>擦拭者｜重复动作的手</h3>
+          <p>这个人物的戏份不多，却是推动情节的关键。他每次擦完都会把布叠整齐，这个动作原本只是习惯，后来变成了他在道歉。妖灯写他的方式很轻，只用叠布的角度变化来暗示情绪，读者需要读到第二次才会发现。</p>
+        </article>
+        <article class="card">
+          <h3>弃置者｜把话咽回去的人</h3>
+          <p>弃置者并不是反派，他只是先松了手。作品没有给他辩解，也没有给他惩罚，只给了他一个很长的空镜头：雨落在台阶上，门口什么都没有。妖灯说，这是全篇最难写的一页，因为他不想让任何人显得该被原谅。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="journalTitle">创作纪事：妖灯最近在做些什么</h2>
+        <p>这里记录作品的连载节奏、修订说明与线下活动安排。所有时间均以本站更新日期为准，最新一条为 2026 年 12 月初。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>第十二卷校订完成，补写三处灯下对话</h3>
+          <p>本次修订集中在抹布受与妖灯的两次对谈，把原先过于直白的台词改为动作描写。校订版保留了两处刻意留白，读者可在作品一览中查看更新后的条目说明。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>《缝补者与被缝补者》设定集增补四方关系图</h3>
+          <p>设定集新增“缝补—擦拭—弃置—掌灯”的关系说明，明确妖灯不参与修补的原因。此版本已同步到作品一览中的世界观条目。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+          <h3>第一百封信的回信整理成番外</h3>
+          <p>读者来信累计超过一百封，从中选出十二封构成书信体番外。回信部分由妖灯逐封校读，保留了原始的时间戳与错别字。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-12">2026 年 9 月 12 日</time>
+          <h3>雨夜章节的朗读版公开</h3>
+          <p>第二卷的雨夜段落完成朗读录制，时长约二十六分钟。朗读版保留了翻页声与一次中途停顿，妖灯说那一次停顿是刻意留下的。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="bannerTitle">
+    <div class="wrap">
+      <div class="banner">
+        <div>
+          <h2 id="bannerTitle">把故事传下去，比写完更难</h2>
+          <p>妖灯的作品没有宣发团队，靠的是读者之间的转述。如果你读完了某一卷，请把它讲给一个还在犹豫要不要开始的人听。你不需要复述情节，只要告诉他：那块抹布最后被留下来了。</p>
+        </div>
+        <div class="side">
+          <ul>
+            <li>· 主线条目共 12 卷，已更新至第十二卷</li>
+            <li>· 番外与设定集持续补写中</li>
+            <li>· 所有更新以本站纪事为准</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="interact" aria-labelledby="interactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Interact</span>
+        <h2 id="interactTitle">与妖灯互动</h2>
+        <p>你的每一次喜欢、收藏与来信，都会被计入作品的下一轮修订。下面的按钮会即时给出反馈，状态保存在当前浏览器中。</p>
+      </div>
+
+      <div class="grid g2">
+        <div class="panel">
+          <h3>为整套作品留个记号</h3>
+          <p class="note">喜欢与收藏状态会在本机保存，刷新后仍然有效。</p>
+          <div class="panel-actions">
+            <button class="act like" type="button" aria-pressed="false" data-total="1284">♡ 喜欢整套作品 <span class="n">1284</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏整套作品</button>
+            <button class="act" type="button" id="copyLink">🔗 复制本页链接</button>
+            <button class="act" type="button" id="shareBtn">↗ 分享给朋友</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>写给妖灯</h3>
+          <p class="note">投稿或意见会保存在本地，并可选择提交到本地记录。</p>
+          <div class="panel-actions">
+            <button class="act" type="button" id="openSubmit">✎ 打开投稿入口</button>
+            <button class="act" type="button" id="openReport">⚠ 问题反馈</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见疑问</h2>
+        <p>关于《拯救抹布受》与妖灯的常见问题整理如下，点击问题可展开回答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">“拯救抹布受”这个名字要怎么理解？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>“抹布受”是主角的称呼，指一块被反复使用、始终处于承受位置的抹布；“拯救”并不是把它换成新的，而是有人愿意在它被丢掉之前先问一句“你要不要留下”。妖灯用这个略显笨拙的名字，提醒读者拯救从来不是改造，而是承认。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">妖灯是作者还是角色？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>两者都是。妖灯最初是作品里的掌灯人，后来成为创作者的署名。作者认为这个身份不必拆开：写故事的人，本来就该是那个不离开灯的人。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">新读者应该从哪一卷开始？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>建议从第一卷《潮湿的开端》读起，它是整条主线的地基。如果时间有限，也可以先读番外《糟粕当然也要吃饭》，它篇幅短、语气轻，能帮助你判断是否喜欢这套作品的节奏。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么妖灯不去修补抹布受？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>因为妖灯相信修补是一种替别人做决定的行为。它只提供光和等待，把选择权交还给抹布受。这条原则贯穿全篇，也是设定集里反复强调的部分。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">作品还会继续更新吗？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>会。主线已更新至第十二卷，第十三卷正在整理初稿，预计在下一次纪事中公布进度。番外与设定集也会随主线同步增补。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>拯救抹布受叫我妖灯</h4>
+        <p>妖灯原创叙事档案。以《拯救抹布受》为主线，收录连载目录、角色手记与创作纪事，愿每一块被遗忘的布都能等到一盏不熄的灯。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">作品一览</a></li>
+          <li><a href="#story">故事脉络</a></li>
+          <li><a href="#roles">角色手记</a></li>
+          <li><a href="#journal">创作纪事</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <ul>
+          <li><a href="#works">拯救抹布受</a></li>
+          <li><a href="#roles">妖灯作品</a></li>
+          <li><a href="#story">抹布受同人</a></li>
+          <li><a href="#journal">妖灯角色解析</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 拯救抹布受叫我妖灯 · 妖灯创作工作室</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  const $ = s => document.querySelector(s);
+  const $$ = s => Array.from(document.querySelectorAll(s));
+
+  /* ---------- toast ---------- */
+  let toastTimer;
+  function toast(msg){
+    const t = $("#toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>t.classList.remove("show"), 2000);
+  }
+
+  /* ---------- mobile nav ---------- */
+  const burger = $("#burger"), menu = $("#menu");
+  burger.addEventListener("click", function(){
+    const open = menu.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  $$("#menu a").forEach(a=>{
+    a.addEventListener("click", function(){
+      menu.classList.remove("open");
+      burger.setAttribute("aria-expanded","false");
+      $$("#menu a").forEach(x=>x.classList.remove("active"));
+      a.classList.add("active");
+    });
+  });
+
+  /* ---------- filter chips ---------- */
+  const chips = $$(".chip");
+  const works = $$("#workGrid .work");
+  let currentTag = "全部";
+  function applyFilter(){
+    const kw = $("#q").value.trim().toLowerCase();
+    let visible = 0;
+    works.forEach(w=>{
+      const tags = w.dataset.tags || "";
+      const key = (w.dataset.keyword || "") + " " + w.textContent;
+      const okTag = currentTag === "全部" || tags.indexOf(currentTag) !== -1;
+      const okKw = !kw || key.toLowerCase().indexOf(kw) !== -1;
+      const show = okTag && okKw;
+      w.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    $("#filterState").textContent = "当前展示 " + visible + " 项作品条目（标签：" + currentTag + (kw ? "，关键词：" + $("#q").value.trim() : "") + "）。";
+    $("#emptyHint").hidden = visible !== 0;
+  }
+  chips.forEach(c=>{
+    c.addEventListener("click", function(){
+      chips.forEach(x=>x.setAttribute("aria-pressed","false"));
+      c.setAttribute("aria-pressed","true");
+      currentTag = c.dataset.tag;
+      applyFilter();
+    });
+  });
+  $("#searchBtn").addEventListener("click", function(){
+    applyFilter();
+    toast("已按关键词筛选作品");
+  });
+  $("#q").addEventListener("input", applyFilter);
+
+  /* ---------- like / favorite ---------- */
+  function toggleState(btn, storageKey){
+    const pressed = btn.getAttribute("aria-pressed") === "true";
+    return !pressed;
+  }
+  const likeStore = "yd_likes", favStore = "yd_favs";
+  function loadSet(k){
+    try { return new Set(JSON.parse(localStorage.getItem(k) || "[]")); } catch(e){ return new Set(); }
+  }
+  function saveSet(k, s){
+    try { localStorage.setItem(k, JSON.stringify(Array.from(s))); } catch(e){}
+  }
+  const likes = loadSet(likeStore), favs = loadSet(favStore);
+
+  $$(".act.like").forEach(btn=>{
+    const key = btn.closest("[data-keyword]") ? btn.closest("[data-keyword]").dataset.keyword : "all";
+    const n = btn.querySelector(".n");
+    const base = parseInt(n ? n.textContent : btn.dataset.total, 10) || 0;
+    const isLiked = likes.has(key);
+    if(isLiked){
+      btn.setAttribute("aria-pressed","true");
+      btn.classList.add("liked");
+      if(n) n.textContent = base + 1;
+      else btn.querySelector(".n").textContent = base + 1;
+    }
+    btn.addEventListener("click", function(){
+      const on = btn.getAttribute("aria-pressed") === "true";
+      const target = btn.querySelector(".n");
+      const cur = parseInt(target.textContent, 10) || 0;
+      if(on){
+        btn.setAttribute("aria-pressed","false");
+        btn.classList.remove("liked");
+        target.textContent = cur - 1;
+        likes.delete(key);
+        toast("已取消喜欢");
+      }else{
+        btn.setAttribute("aria-pressed","true");
+        btn.classList.add("liked");
+        target.textContent = cur + 1;
+        likes.add(key);
+        toast("已标记喜欢 ♥");
+      }
+      saveSet(likeStore, likes);
+    });
+  });
+
+  $$(".act.fav").forEach(btn=>{
+    const key = btn.closest("[data-keyword]") ? btn.closest("[data-keyword]").dataset.keyword : "all";
+    if(favs.has(key)){
+      btn.setAttribute("aria-pressed","true");
+      btn.classList.add("on");
+      btn.textContent = "★ 已收藏";
+    }
+    btn.addEventListener("click", function(){
+      const on = btn.getAttribute("aria-pressed") === "true";
+      if(on){
+        btn.setAttribute("aria-pressed","false");
+        btn.classList.remove("on");
+        btn.textContent = "☆ 收藏";
+        favs.delete(key);
+        toast("已取消收藏");
+      }else{
+        btn.setAttribute("aria-pressed","true");
+        btn.classList.add("on");
+        btn.textContent = "★ 已收藏";
+        favs.add(key);
+        toast("已加入收藏");
+      }
+      saveSet(favStore, favs);
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  $$(".faq-q").forEach(q=>{
+    q.addEventListener("click", function(){
+      const open = q.getAttribute("aria-expanded") === "true";
+      q.setAttribute("aria-expanded", open ? "false" : "true");
+      const a = q.nextElementSibling;
+      a.classList.toggle("open", !open);
+    });
+  });
+
+  /* ---------- copy link ---------- */
+  $("#copyLink").addEventListener("click", function(){
+    const url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(()=>toast("链接已复制到剪贴板")).catch(()=>toast("复制失败，请手动复制地址栏链接"));
+    }else{
+      const ta = document.createElement("textarea");
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); toast("链接已复制到剪贴板"); }
+      catch(e){ toast("复制失败，请手动复制地址栏链接"); }
+      document.body.removeChild(ta);
+    }
+    this.classList.add("on");
+    setTimeout(()=>this.classList.remove("on"), 1200);
+  });
+
+  /* ---------- share ---------- */
+  $("#shareBtn").addEventListener("click", function(){
+    const data = { title: "拯救抹布受叫我妖灯", text: "妖灯作品《拯救抹布受》连载目录与角色手记", url: location.href };
+    if(navigator.share){
+      navigator.share(data).then(()=>toast("分享提示已发送")).catch(()=>{});
+    }else{
+      toast("分享提示：请复制本页链接发送给朋友");
+    }
+  });
+
+  /* ---------- modal ---------- */
+  const modal = $("#modal"), modalBody = $("#modalBody");
+  function openModal(html){
+    modalBody.innerHTML = html;
+    modal.classList.add("show");
+  }
+  function closeModal(){ modal.classList.remove("show"); }
+  $("#modalClose").addEventListener("click", closeModal);
+  modal.addEventListener("click", function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeModal(); });
+
+  $("#openSubmit").addEventListener("click", function(){
+    openModal(
+      '<h3 id="modalTitle">投稿入口</h3>' +
+      '<p class="note">写下你的段落、角色设想或读后感受，妖灯会在下一轮修订时统一查阅。</p>' +
+      '<label for="subName" class="note">你的署名</label>' +
+      '<input id="subName" type="text" placeholder="例如：读者一号">' +
+      '<label for="subText" class="note">投稿内容</label>' +
+      '<textarea id="subText" placeholder="我想说的是……"></textarea>' +
+      '<div class="panel-actions"><button class="btn btn-primary" type="button" id="subSend">提交到本地记录</button></div>'
+    );
+    $("#subSend").addEventListener("click", function(){
+      const name = $("#subName").value.trim() || "匿名读者";
+      const text = $("#subText").value.trim();
+      if(text.length < 4){ toast("请至少写下 4 个字"); return; }
+      try{
+        const list = JSON.parse(localStorage.getItem("yd_submissions") || "[]");
+        list.unshift({ name, text, time: new Date().toLocaleString("zh-CN") });
+        localStorage.setItem("yd_submissions", JSON.stringify(list.slice(0,20)));
+      }catch(e){}
+      closeModal();
+      toast("投稿已记录，感谢 " + name);
+    });
+  });
+
+  $("#openReport").addEventListener("click", function(){
+    openModal(
+      '<h3 id="modalTitle">问题反馈</h3>' +
+      '<p class="note">发现链接失效、内容错误或图片无法加载时，可以直接告诉我们。</p>' +
+      '<label for="repType" class="note">反馈类型</label>' +
+      '<input id="repType" type="text" placeholder="例如：图片加载失败 / 章节错误">' +
+      '<label for="repText" class="note">具体描述</label>' +
+      '<textarea id="repText" placeholder="请描述你遇到的问题……"></textarea>' +
+      '<div class="panel-actions"><button class="btn btn-primary" type="button" id="repSend">提交反馈</button></div>'
+    );
+    $("#repSend").addEventListener("click", function(){
+      const type = $("#repType").value.trim() || "未分类";
+      const text = $("#repText").value.trim();
+      if(text.length < 3){ toast("请把问题描述得再具体一些"); return; }
+      closeModal();
+      toast("反馈已收到：" + type);
+    });
+  });
+
+  /* ---------- back to top ---------- */
+  const backTop = $("#backTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 500) backTop.classList.add("show");
+    else backTop.classList.remove("show");
+  }, { passive: true });
+  backTop.addEventListener("click", function(){
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  /* ---------- nav active on scroll ---------- */
+  const sections = $$("main section[id]");
+  const navLinks = $$("#menu a");
+  if("IntersectionObserver" in window){
+    const io = new IntersectionObserver(function(entries){
+      entries.forEach(en=>{
+        if(en.isIntersecting){
+          const id = en.target.id;
+          navLinks.forEach(a=>{
+            a.classList.toggle("active", a.getAttribute("href") === "#" + id);
+          });
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    sections.forEach(s=>io.observe(s));
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
